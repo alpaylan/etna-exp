@@ -12,7 +12,7 @@ strategy=$1
 
 # Validate the generator name by looking up `*Generator.v` in `Strategies` directory
 if [ ! -f "Strategies/$strategy"".v" ]; then
-    echo "Error: The generator name is invalid."
+    echo "Error: The generator name '$strategy' is invalid."
     # Provide a list of valid fuzzers
     echo "Valid generators are:"
     for f in Strategies/*Generator.v; do
