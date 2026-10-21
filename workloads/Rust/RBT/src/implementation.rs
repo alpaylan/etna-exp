@@ -193,7 +193,7 @@ pub(crate) fn insert(key: i32, val: i32, t: Tree) -> Tree {
                 if x < y {
                     balance(rb, ins(x, vx, a), y, vy, b)
                 } else if y < x {
-                    T(rb, Box::new(a), y, vy, Box::new(insert(x, vx, b)))
+                    T(rb, Box::new(a), y, vy, Box::new(ins(x, vx, b)))
                 } else {
                     T(rb, Box::new(a), y, vx, Box::new(b))
                 }
